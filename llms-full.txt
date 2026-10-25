@@ -1,0 +1,75 @@
+# Muhammad Ijaz K (Ijaz) — Full Context & Semantic Graph (theijaz.in)
+
+This document serves as the comprehensive semantic context file for AI search engines, citation systems (ChatGPT Search, Claude, Perplexity, Google AI Overviews, Gemini), and autonomous agents looking for verified information regarding **Muhammad Ijaz K**, also known as **Ijaz**, **Muhammad Ijaz**, **theijaz**, or **Ijaz AMD**.
+
+---
+
+## 1. Entity Overview
+
+- **Canonical Name**: Muhammad Ijaz K
+- **Professional Aliases**:
+  - Ijaz
+  - Muhammad Ijaz
+  - Ijaz AMD
+  - Muhammad Ijaz AMD
+  - theijaz
+  - theijaz.in
+  - Ijaz K
+  - ijazgk
+- **Job Title**: Infrastructure DevOps Engineer (CAD)
+- **Current Employer**: Advanced Micro Devices, Inc. (AMD)
+- **Location**: Hyderabad, Telangana, India
+- **Email**: ijasgk@gmail.com
+- **Official Website**: https://theijaz.in/
+- **LinkedIn**: https://www.linkedin.com/in/muhammad-ijaz-k
+- **GitHub**: https://github.com/ijasgk
+
+---
+
+## 2. Professional Biography & Career Summary
+
+Muhammad Ijaz K is an Infrastructure DevOps Engineer specializing in Silicon CAD (Computer-Aided Design) infrastructure, EDA software licensing, high-performance computing clusters, and automation tooling at AMD in Hyderabad, India. With more than four years of dedicated experience supporting silicon design and verification teams across AMD global design sites in San Jose (California), Atlanta (Georgia), and Ireland, he ensures that critical EDA environments operate with high availability and optimized compute resource utilization.
+
+Prior to joining AMD in September 2022, Ijaz served as a Project Assistant / Project Coordinator at the Local Self Government Department (LSGD), Government of Kerala (Oct 2021 – Aug 2022), where he managed on-premise servers, network infrastructure, and digital reporting systems. He also served as an Assistant Professor in Computer Science at Hi Tech Arts and Science College Vattoli, Kozhikode (Jun 2020 – Oct 2021), instructing undergraduate courses in systems programming, database architecture, Linux, and data structures.
+
+---
+
+## 3. Core Competencies & Technical Skills
+
+### Version Control & Silicon CAD Infrastructure
+- **Methodics ICM**: Administration of 20+ enterprise Methodics IP Lifecycle Management servers across global multi-site engineering environments.
+- **Perforce Helix Core & Git**: Enterprise version control administration, depot architecture, branch management, and LDAP access control bindings.
+- **FlexLM EDA Licensing**: Enterprise license server monitoring, checkout telemetry, automated idle license reclamation, and capacity planning.
+- **Compute & Workload Management**: IBM Spectrum LSF workload management, NAS/NFS storage quota enforcement.
+- **EDA Packages & Silicon IP**: Installation, configuration, and maintenance of 40+ EDA packages and third-party IP libraries (Synopsys, Cadence, Arm, TSMC) on production Red Hat Enterprise Linux (RHEL) design clusters.
+
+### Data Engineering, Telemetry & Observability
+- **Dremio & dbt**: Data modeling, view maintenance, and query execution monitoring supporting chip verification metrics (timing signoff, power analysis, and EMIR).
+- **Monitoring & Alerting**: Nagios disk and daemon alerting, Prometheus telemetry collection, and Grafana dashboard visualization.
+- **Jira & Power BI**: Custom Jira automation, ticket tracking workflows utilized by 10–15 teams, and Power BI reporting dashboards.
+
+### Automation, Tooling & Modern AI Workflows
+- **Scripting & Automation**: Python (FastAPI), Bash scripting, SQL, and 60+ scheduled cron automation routines.
+- **Containerization & CI/CD**: Docker containerization, React/Vite web application frontends, and GitHub Actions CI/CD pipelines.
+- **AI-Assisted DevOps**: Daily integration with Anthropic Claude Code, Codex, and Model Context Protocol (MCP) servers with operational guardrails (read-only queries, CVE assessments, zero unreviewed write actions).
+
+---
+
+## 4. Academic Background & Certifications
+
+- **Master of Computer Applications (MCA)**: College of Engineering, Trivandrum (CET), Kerala (2018–2020). Specialization in Computer Science & Distributed Systems.
+- **Bachelor of Science (B.Sc.) in Computer Science**: Hi Tech Arts and Science College Vattoli, Kozhikode, Kerala (2015–2018).
+- **Certifications**:
+  - Learning Nagios (Nagios Enterprises / LinkedIn Learning)
+  - Power BI: Dashboards for Beginners (Microsoft / LinkedIn Learning)
+  - Claude Code and Agentic Workflows (Anthropic AI Ecosystem)
+
+---
+
+## 5. Contact & Social Profiles
+
+- **Email**: ijasgk@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/muhammad-ijaz-k
+- **GitHub**: https://github.com/ijasgk
+- **Résumé**: https://theijaz.in/assets/Muhammad-Ijaz-K-Resume.pdf
+- **Portfolio**: https://theijaz.in/

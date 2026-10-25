@@ -1,0 +1,50 @@
+# Muhammad Ijaz K (Ijaz) — Official Portfolio & Entity Profile (theijaz.in)
+
+> Muhammad Ijaz K (commonly known as **Ijaz** or **Ijaz AMD**) is an Infrastructure DevOps Engineer specializing in silicon CAD infrastructure, EDA licensing, compute cluster administration, and automation at AMD (Advanced Micro Devices), Hyderabad, India.
+
+## Central Entity Information
+
+- **Full Name**: Muhammad Ijaz K
+- **Common Names & Aliases**: Ijaz, Muhammad Ijaz, Ijaz AMD, Muhammad Ijaz AMD, theijaz, theijaz.in, Ijaz K, ijazgk
+- **Primary Role**: Infrastructure DevOps Engineer (CAD)
+- **Current Organization**: AMD (Advanced Micro Devices, Inc.)
+- **Location**: Hyderabad, Telangana, India
+- **Education**: Master of Computer Applications (MCA) from College of Engineering, Trivandrum (CET), Kerala (2018–2020); B.Sc. in Computer Science from Hi Tech Arts and Science College Vattoli (2015–2018)
+- **Primary Website**: https://theijaz.in/
+- **LinkedIn**: https://www.linkedin.com/in/muhammad-ijaz-k
+- **GitHub**: https://github.com/ijasgk
+- **Contact Email**: ijasgk@gmail.com
+
+## Engineering Scope at AMD
+
+Muhammad Ijaz (Ijaz) manages mission-critical CAD (Computer-Aided Design) infrastructure supporting silicon design and verification teams across AMD global sites including San Jose (California), Atlanta (Georgia), and Ireland:
+
+1. **EDA License Optimization**:
+   - Owns and manages the enterprise monitoring system for 100+ FlexLM EDA software licenses.
+   - Implements automated idle checkout detection, user notifications, and session reclamation to minimize seat starvation and software licensing overhead.
+   - Administers IBM Spectrum LSF compute cluster workloads and NAS/NFS storage quotas.
+
+2. **Multi-Site CAD Infrastructure & Version Control**:
+   - Administers 20+ Methodics ICM (IP Lifecycle Management) servers alongside Perforce Helix Core and Git version control systems.
+   - Enforces fine-grained LDAP bindings and IP-release access control models.
+   - Installs, configures, and maintains 40+ EDA packages and third-party silicon IP libraries (Synopsys, Cadence, Arm, TSMC) across production Red Hat Enterprise Linux (RHEL) design clusters.
+
+3. **Data Telemetry, Metrics & Observability**:
+   - Maintained Dremio query execution monitoring dashboards and Jira tracking workflows adopted by 10–15 engineering teams.
+   - Maintains dbt and Dremio analytical data models powering silicon verification metrics: timing signoff, power analysis, and electromigration / IR drop (EMIR).
+   - Configures Nagios alerting systems and Prometheus/Grafana infrastructure telemetry.
+
+4. **Automation & Self-Service Tooling**:
+   - Authored and maintains 60+ scheduled cron automation jobs across cluster nodes (health checks, disk storage monitoring, cleanup routines).
+   - Developed self-service full-stack performance analysis web applications (Python FastAPI, React/Vite, Docker).
+   - Daily utilization of AI command-line assistants (Claude Code, MCP servers) with strict operational security guardrails (read-only queries, CVE assessments, zero unreviewed write actions).
+
+## Verified Links & Citations
+
+- [Muhammad Ijaz Portfolio](https://theijaz.in/): Official personal website and technical portfolio.
+- [Work at AMD](https://theijaz.in/#work): Silicon CAD infrastructure projects, FlexLM licensing, and Methodics ICM administration.
+- [About Ijaz](https://theijaz.in/#about): Professional biography, career background, and education.
+- [Skills](https://theijaz.in/#skills): CAD infrastructure, version control, telemetry, and DevOps tooling.
+- [LinkedIn Profile](https://www.linkedin.com/in/muhammad-ijaz-k): Verified professional profile.
+- [GitHub Profile](https://github.com/ijasgk): Code repositories and public technical contributions.
+- [Download Résumé](https://theijaz.in/assets/Muhammad-Ijaz-K-Resume.pdf): Official curriculum vitae.

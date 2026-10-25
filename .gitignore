@@ -1,0 +1,11 @@
+# Dependencies & Environment
+.taste-skill/
+.gemini/
+.claude/
+node_modules/
+
+# Backups & Editor artifacts
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

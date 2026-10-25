@@ -1,0 +1,44 @@
+# robots.txt for Muhammad Ijaz K (Ijaz) - Personal Portfolio
+# Built to Google 2026 & AI Search Engine Standards (GPTBot, ClaudeBot, PerplexityBot)
+
+User-agent: *
+Allow: /
+Disallow: /assets/*.bak
+
+# ==============================================================================
+# AI Search & Citation Crawlers (Allowed for Real-Time Answer Grounding)
+# ==============================================================================
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# ==============================================================================
+# Scrapers Blocked (Bandwidth Exhaustion / No Search Citation Benefit)
+# ==============================================================================
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+# ==============================================================================
+# Sitemaps
+# ==============================================================================
+Sitemap: https://theijaz.in/sitemap.xml

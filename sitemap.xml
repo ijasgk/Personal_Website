@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Primary Homepage & Portfolio (Muhammad Ijaz K - theijaz.in) -->
+  <url>
+    <loc>https://theijaz.in/</loc>
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://theijaz.in/images/profile-avatar.jpg</image:loc>
+      <image:title>Muhammad Ijaz K (Ijaz) - Infrastructure DevOps Engineer (CAD) at AMD</image:title>
+      <image:caption>Official portrait of Muhammad Ijaz K, Silicon CAD Infrastructure and DevOps Engineer at AMD Hyderabad</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://theijaz.in/images/about-portrait.jpg</image:loc>
+      <image:title>Muhammad Ijaz K - About Portrait</image:title>
+      <image:caption>Muhammad Ijaz K (Ijaz AMD) - Professional CAD DevOps Engineer</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Official Résumé / Curriculum Vitae (PDF) -->
+  <url>
+    <loc>https://theijaz.in/assets/Muhammad-Ijaz-K-Resume.pdf</loc>
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
