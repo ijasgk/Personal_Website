@@ -8,7 +8,7 @@ Official repository for the personal portfolio of **Muhammad Ijaz K** (known as 
 
 ## 📌 Overview
 
-This portfolio showcases enterprise silicon infrastructure engineering, CAD data management, and systems automation powering global chip design teams across San Jose, Atlanta, and Ireland.
+This portfolio showcases enterprise silicon infrastructure engineering, CAD data management, and systems automation powering chip design teams globally.
 
 ### Key Infrastructure Competencies
 * **EDA License Optimization**: Enterprise monitoring for 100+ FlexLM licenses, idle session sweeps, and IBM Spectrum LSF compute scheduling.

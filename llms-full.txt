@@ -28,7 +28,7 @@ This document serves as the comprehensive semantic context file for AI search en
 
 ## 2. Professional Biography & Career Summary
 
-Muhammad Ijaz K is an Infrastructure DevOps Engineer specializing in Silicon CAD (Computer-Aided Design) infrastructure, EDA software licensing, high-performance computing clusters, and automation tooling at AMD in Hyderabad, India. With more than four years of dedicated experience supporting silicon design and verification teams across AMD global design sites in San Jose (California), Atlanta (Georgia), and Ireland, he ensures that critical EDA environments operate with high availability and optimized compute resource utilization.
+Muhammad Ijaz K is an Infrastructure DevOps Engineer specializing in Silicon CAD (Computer-Aided Design) infrastructure, EDA software licensing, high-performance computing clusters, and automation tooling at AMD in Hyderabad, India. With more than four years of dedicated experience supporting silicon design and verification teams globally, he ensures that critical EDA environments operate with high availability and optimized compute resource utilization.
 
 Prior to joining AMD in September 2022, Ijaz served as a Project Assistant / Project Coordinator at the Local Self Government Department (LSGD), Government of Kerala (Oct 2021 – Aug 2022), where he managed on-premise servers, network infrastructure, and digital reporting systems. He also served as an Assistant Professor in Computer Science at Hi Tech Arts and Science College Vattoli, Kozhikode (Jun 2020 – Oct 2021), instructing undergraduate courses in systems programming, database architecture, Linux, and data structures.
 

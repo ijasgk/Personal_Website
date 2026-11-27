@@ -17,7 +17,7 @@
 
 ## Engineering Scope at AMD
 
-Muhammad Ijaz (Ijaz) manages mission-critical CAD (Computer-Aided Design) infrastructure supporting silicon design and verification teams across AMD global sites including San Jose (California), Atlanta (Georgia), and Ireland:
+Muhammad Ijaz (Ijaz) manages mission-critical CAD (Computer-Aided Design) infrastructure supporting silicon design and verification teams globally:
 
 1. **EDA License Optimization**:
    - Owns and manages the enterprise monitoring system for 100+ FlexLM EDA software licenses.
