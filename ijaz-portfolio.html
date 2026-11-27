@@ -726,10 +726,10 @@
     .writeup-tile {
       position: relative;
       display: flex; flex-direction: column; justify-content: space-between; gap: 22px;
-      background: #111611; padding: 24px; min-height: 240px;
+      background: #152716; padding: 24px; min-height: 240px;
       transition: background-color .2s, transform .25s cubic-bezier(.16,1,.3,1);
     }
-    .writeup-tile:hover { background: #172017; transform: translateY(-2px); }
+    .writeup-tile:hover { background: #1b311d; transform: translateY(-2px); }
     .writeup-open {
       display: flex; flex-direction: column; flex: 1;
       min-width: 0; min-height: 44px; text-decoration: none; color: inherit;
@@ -744,14 +744,14 @@
     .writeup-icon {
       flex: none; width: 42px; height: 42px;
       display: inline-flex; align-items: center; justify-content: center;
-      background: #1a281b; color: var(--accent);
+      background: #1e361f; color: var(--accent);
       transition: background-color .2s, color .2s;
     }
     .writeup-tile:hover .writeup-icon { background: var(--accent); color: var(--accent-ink); }
     .writeup-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
     samp.doc-type {
       font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
-      padding: 2px 8px; background: #1d2d1e; color: var(--accent);
+      padding: 2px 8px; background: #1e361f; color: var(--accent);
     }
     .doc-info { font-size: var(--small); color: var(--soft); }
     .writeup-title {
@@ -777,7 +777,7 @@
       position: relative; z-index: 2;
       display: inline-flex; align-items: center; justify-content: center; gap: 7px;
       min-height: 44px; padding: 0 16px;
-      background: #1d2d1e; color: var(--ink);
+      background: #1e361f; color: var(--ink);
       font-size: var(--small); font-weight: 600;
       transition: background-color .2s, color .2s, transform .15s;
     }
@@ -1207,28 +1207,41 @@
               <div class="row"><a class="k" href="https://www.linkedin.com/in/muhammad-ijaz-k" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="ext-icon" aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a><span class="v">in/muhammad-ijaz-k</span></div>
               <div class="row"><a class="k" href="https://github.com/ijasgk" target="_blank" rel="noopener noreferrer">GitHub<svg class="ext-icon" aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a><span class="v">github.com/ijasgk</span></div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="rows" data-reveal>
-              <p class="group-label">Previous Experience</p>
-              <div class="row">
-                <span class="k">Project Assistant / Project Coordinator</span><span class="v">Oct 2021 – Aug 2022</span>
-                <span class="org">Local Self Government Department (LSGD), Government of Kerala</span>
-                <ul class="exp-bullets">
-                  <li>Managed on-premise servers and network infrastructure maintenance.</li>
-                  <li>Oversaw digital reporting for Central and State Government grants.</li>
-                  <li>Supported IT operations and executive reporting under the Secretary of LSGD.</li>
-                  <li>Handled official correspondence, records, and multi-department coordination.</li>
-                </ul>
-              </div>
-              <div class="row gap-top">
-                <span class="k">Assistant Professor in Computer Science</span><span class="v">Jun 2020 – Oct 2021</span>
-                <span class="org">Hi Tech Arts and Science College Vattoli, Kozhikode</span>
-                <ul class="exp-bullets">
-                  <li>Taught undergraduate courses in systems programming, database structures, and core computer science.</li>
-                  <li>Conducted hands-on C/C++, Linux, and data-structures laboratory sessions.</li>
-                  <li>Mentored undergraduate student software engineering projects.</li>
-                </ul>
-              </div>
+    <!-- ====================================================================
+         PREVIOUS EXPERIENCE
+         ==================================================================== -->
+    <section class="sec f-black" id="experience" aria-labelledby="exp-h">
+      <div class="wrap edu-grid">
+        <div class="sec-head" data-reveal>
+          <h2 id="exp-h">Previous Experience</h2>
+        </div>
+
+        <div class="edu-body">
+          <div class="rows" data-reveal>
+            <p class="group-label">Before AMD</p>
+            <div class="row">
+              <span class="k">Project Assistant / Project Coordinator</span><span class="v">Oct 2021 – Aug 2022</span>
+              <span class="org">Local Self Government Department (LSGD), Government of Kerala</span>
+              <ul class="exp-bullets">
+                <li>Managed on-premise servers and network infrastructure maintenance.</li>
+                <li>Oversaw digital reporting for Central and State Government grants.</li>
+                <li>Supported IT operations and executive reporting under the Secretary of LSGD.</li>
+                <li>Handled official correspondence, records, and multi-department coordination.</li>
+              </ul>
+            </div>
+            <div class="row gap-top">
+              <span class="k">Assistant Professor in Computer Science</span><span class="v">Jun 2020 – Oct 2021</span>
+              <span class="org">Hi Tech Arts and Science College Vattoli, Kozhikode</span>
+              <ul class="exp-bullets">
+                <li>Taught undergraduate courses in systems programming, database structures, and core computer science.</li>
+                <li>Conducted hands-on C/C++, Linux, and data-structures laboratory sessions.</li>
+                <li>Mentored undergraduate student software engineering projects.</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -1238,7 +1251,7 @@
     <!-- ====================================================================
          SKILLS
          ==================================================================== -->
-    <section class="sec f-black" id="skills" aria-labelledby="skills-h">
+    <section class="sec" id="skills" aria-labelledby="skills-h">
       <div class="wrap">
         <div class="sec-head" data-reveal>
           <h2 id="skills-h">Skills</h2>
@@ -1271,7 +1284,7 @@
     <!-- ====================================================================
          EDUCATION
          ==================================================================== -->
-    <section class="sec" id="education" aria-labelledby="edu-h">
+    <section class="sec f-black" id="education" aria-labelledby="edu-h">
       <div class="wrap edu-grid">
         <div class="sec-head" data-reveal>
           <h2 id="edu-h">Education and certifications</h2>
@@ -1312,7 +1325,7 @@
     <!-- ====================================================================
          WRITE UPS: technical notes, architecture docs, and PDFs
          ==================================================================== -->
-    <section class="sec f-black" id="write-ups" aria-labelledby="writeups-h">
+    <section class="sec" id="write-ups" aria-labelledby="writeups-h">
       <div class="wrap">
         <div class="writeups-head" data-reveal>
           <div class="sec-head">
@@ -1416,6 +1429,7 @@
           <a href="#numbers">Numbers</a>
           <a href="#work">Work at AMD</a>
           <a href="#about">About</a>
+          <a href="#experience">Previous Experience</a>
           <a href="#skills">Skills</a>
           <a href="#education">Education</a>
           <a href="#write-ups">Write Ups</a>
