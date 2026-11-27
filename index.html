@@ -680,6 +680,14 @@
     .rows.facts .row .k, .rows.facts .row .v { font-size: var(--body); }
     .rows.facts .row .v { color: var(--ink); }
     .rows a.k:hover { color: var(--accent); }
+    .rows .row .org { grid-column: 1 / -1; color: var(--accent); font-size: var(--small); font-weight: 600; margin-top: 2px; }
+    .exp-bullets {
+      grid-column: 1 / -1;
+      display: flex; flex-direction: column; gap: 6px;
+      margin-top: 8px; padding-left: 18px;
+      list-style: disc; color: var(--ink); font-size: var(--small); line-height: 1.45; max-width: 56ch;
+    }
+    .exp-bullets li::marker { color: var(--accent); }
 
     /* ==========================================================================
        SKILLS: one size, one weight, aligned columns
@@ -1201,14 +1209,25 @@
             </div>
 
             <div class="rows" data-reveal>
-              <p class="group-label">Before AMD</p>
+              <p class="group-label">Previous Experience</p>
               <div class="row">
                 <span class="k">Project Assistant / Project Coordinator</span><span class="v">Oct 2021 – Aug 2022</span>
-                <span class="d">Local Self Government Department (LSGD), Government of Kerala. Managed on-premise servers and network maintenance, digital reporting for Central and State Government grants, and IT operations and executive reporting under the Secretary of LSGD. Handled official correspondence, records and multi-department coordination.</span>
+                <span class="org">Local Self Government Department (LSGD), Government of Kerala</span>
+                <ul class="exp-bullets">
+                  <li>Managed on-premise servers and network infrastructure maintenance.</li>
+                  <li>Oversaw digital reporting for Central and State Government grants.</li>
+                  <li>Supported IT operations and executive reporting under the Secretary of LSGD.</li>
+                  <li>Handled official correspondence, records, and multi-department coordination.</li>
+                </ul>
               </div>
               <div class="row gap-top">
                 <span class="k">Assistant Professor in Computer Science</span><span class="v">Jun 2020 – Oct 2021</span>
-                <span class="d">Hi Tech Arts and Science College Vattoli, Kozhikode. Taught undergraduate systems programming, database structures and core computer science, ran C/C++, Linux and data-structures labs, and mentored student software projects.</span>
+                <span class="org">Hi Tech Arts and Science College Vattoli, Kozhikode</span>
+                <ul class="exp-bullets">
+                  <li>Taught undergraduate courses in systems programming, database structures, and core computer science.</li>
+                  <li>Conducted hands-on C/C++, Linux, and data-structures laboratory sessions.</li>
+                  <li>Mentored undergraduate student software engineering projects.</li>
+                </ul>
               </div>
             </div>
           </div>
