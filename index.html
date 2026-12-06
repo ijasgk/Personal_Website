@@ -794,7 +794,19 @@
     .contact-top {
       display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--gap); align-items: start;
     }
-    .contact-top h2 { grid-column: 1 / span 5; font-size: var(--lead); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; max-width: 20ch; }
+    .contact-aside { grid-column: 1 / span 5; }
+    .contact-top h2 { font-size: var(--lead); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; max-width: 20ch; }
+    .coffee-note {
+      margin-top: 28px; padding: 18px 20px; max-width: 36ch;
+      background: #edf2ea; color: var(--paper-ink);
+      font-size: var(--small); line-height: 1.5;
+    }
+    .coffee-note-head {
+      display: flex; align-items: center; gap: 8px;
+      font-weight: 600; margin-bottom: 6px; color: var(--paper-ink);
+    }
+    .coffee-note p { color: var(--paper-soft); margin-bottom: 10px; }
+    .coffee-note .link { display: inline-flex; align-items: center; min-height: 36px; color: var(--paper-ink); }
     .contact-form { grid-column: 7 / span 6; display: flex; flex-direction: column; gap: 18px; }
     .field-wrap { display: flex; flex-direction: column; gap: 6px; }
     .field-label {
@@ -900,7 +912,7 @@
         grid-template-columns: minmax(0, 1fr);
       }
       .stats-grid .sec-head, .ledger, .sites-grid .sec-head, .sites-body, .edu-grid .sec-head, .edu-body,
-      .about-top .sec-head, .about-top p, .portrait, .about-right, .contact-top h2, .contact-form,
+      .about-top .sec-head, .about-top p, .portrait, .about-right, .contact-aside, .contact-form,
       .foot-places, .foot-links, .project .text, .project .figure, .project.flip .text, .project.flip .figure {
         grid-column: 1 / -1; grid-row: auto;
       }
@@ -910,7 +922,7 @@
       .project .figure { margin-top: 28px; }
       .project.flip .figure { order: 2; }
       .portrait { margin-bottom: 40px; max-width: 380px; }
-      .contact-top h2 { margin-bottom: 28px; }
+      .contact-aside { margin-bottom: 28px; }
       .foot-links { margin-top: 36px; }
       .edu-grid .sec-head { position: static; }
 
@@ -1368,7 +1380,17 @@
     <section class="sec f-paper contact" id="contact" aria-labelledby="contact-h">
       <div class="wrap" style="display:flex; flex-direction:column; flex:1;">
         <div class="contact-top">
-          <h2 id="contact-h" data-reveal>Roles, infrastructure questions, collaboration: write to me.</h2>
+          <div class="contact-aside">
+            <h2 id="contact-h" data-reveal>Roles, infrastructure questions, collaboration: write to me.</h2>
+            <div class="coffee-note" data-reveal style="--i:1">
+              <div class="coffee-note-head">
+                <svg class="btn-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                <span>Side experiment: Buy Me a Coffee</span>
+              </div>
+              <p>I just created this page out of curiosity to test the platform and see how it works.</p>
+              <a class="link" href="https://mc.buymeacoffee.com/links/syeBElcIAfGRBFfaDZFMCfbaAGbcuelkffAUzfnXWkWMvGVwFRcgiAVRKXjWFKGJjgRBFAVlbffauzfPCXGwFqK/3779507?link=theijaz" target="_blank" rel="noopener noreferrer">Take a look<svg class="ext-icon" aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            </div>
+          </div>
 
           <form class="contact-form" id="contactForm" action="https://formspree.io/f/xbjnqzzw" method="POST" data-reveal style="--i:1">
             <div class="field-wrap">
@@ -1424,6 +1446,7 @@
           <a href="https://www.linkedin.com/in/muhammad-ijaz-k" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="ext-icon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
           <a href="https://github.com/ijasgk" target="_blank" rel="noopener noreferrer">GitHub<svg class="ext-icon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
           <a href="assets/Muhammad-Ijaz-K-Resume.pdf" download>Resume (PDF)<svg class="ext-icon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          <a href="https://mc.buymeacoffee.com/links/syeBElcIAfGRBFfaDZFMCfbaAGbcuelkffAUzfnXWkWMvGVwFRcgiAVRKXjWFKGJjgRBFAVlbffauzfPCXGwFqK/3779507?link=theijaz" target="_blank" rel="noopener noreferrer">Buy Me a Coffee (testing it out)<svg class="ext-icon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
         </div>
         <nav class="foot-links" aria-label="Footer navigation">
           <a href="#numbers">Numbers</a>
