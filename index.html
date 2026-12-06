@@ -674,8 +674,9 @@
     .about-facts-wrap .about-right { grid-column: 5 / span 8; }
     .about-photos {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: var(--gap);
+      max-width: 760px;
       margin-top: clamp(48px, 6vw, 88px);
     }
     .about-photo { margin: 0; overflow: hidden; background: #142816; aspect-ratio: 4 / 5; }
@@ -1254,13 +1255,7 @@
           <figure class="about-photo focus-sky" data-reveal style="--i:0">
             <img src="images/personal-skyline.jpg" alt="Muhammad Ijaz K outdoors overlooking the Hyderabad skyline" width="900" height="1994" loading="lazy" decoding="async">
           </figure>
-          <figure class="about-photo" data-reveal style="--i:1">
-            <img src="images/personal-outdoor.jpg" alt="Muhammad Ijaz K outdoors in a striped shirt" width="900" height="1200" loading="lazy" decoding="async">
-          </figure>
-          <figure class="about-photo focus-mid" data-reveal style="--i:2">
-            <img src="images/personal-candid.webp" alt="Muhammad Ijaz K seated candid portrait" width="900" height="1125" loading="lazy" decoding="async">
-          </figure>
-          <figure class="about-photo focus-low" data-reveal style="--i:3">
+          <figure class="about-photo focus-low" data-reveal style="--i:1">
             <img src="images/personal-hyderabad.jpg" alt="Muhammad Ijaz K in a stone arch corridor in Hyderabad" width="1000" height="2215" loading="lazy" decoding="async">
           </figure>
         </div>
