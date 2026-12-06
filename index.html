@@ -10,7 +10,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://theijaz.in/">
   <meta name="theme-color" content="#0f1f10">
-  <link rel="icon" href="images/favicon.png" type="image/png" sizes="612x612">
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="192x192">
   <link rel="shortcut icon" href="images/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="images/favicon.png">
 
@@ -20,9 +20,9 @@
   <meta property="og:title" content="Muhammad Ijaz K · Infrastructure DevOps Engineer (CAD) | AMD">
   <meta property="og:description" content="Official portfolio of Muhammad Ijaz K (Ijaz) · Infrastructure DevOps Engineer at AMD. Silicon CAD infrastructure, Methodics ICM, FlexLM, and systems automation.">
   <meta property="og:url" content="https://theijaz.in/">
-  <meta property="og:image" content="https://theijaz.in/images/profile-avatar.jpg">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="1024">
+  <meta property="og:image" content="https://theijaz.in/images/personal-portrait.jpg">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="1882">
   <meta property="og:image:alt" content="Muhammad Ijaz K (Ijaz) · Infrastructure DevOps Engineer (CAD) at AMD">
   <meta property="og:locale" content="en_US">
   <meta property="profile:first_name" content="Muhammad Ijaz">
@@ -33,7 +33,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Muhammad Ijaz K · Infrastructure DevOps Engineer (CAD) | AMD">
   <meta name="twitter:description" content="Official website of Muhammad Ijaz K (Ijaz) · Infrastructure DevOps Engineer (CAD) at AMD, Hyderabad.">
-  <meta name="twitter:image" content="https://theijaz.in/images/profile-avatar.jpg">
+  <meta name="twitter:image" content="https://theijaz.in/images/personal-portrait.jpg">
   <meta name="twitter:image:alt" content="Muhammad Ijaz K (Ijaz) · Infrastructure DevOps Engineer at AMD">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -102,7 +102,7 @@
           "ijazgk"
         ],
         "url": "https://theijaz.in/",
-        "image": "https://theijaz.in/images/profile-avatar.jpg",
+        "image": "https://theijaz.in/images/personal-portrait.jpg",
         "jobTitle": "Infrastructure DevOps Engineer (CAD)",
         "description": "Muhammad Ijaz K (known as Ijaz or Ijaz AMD) is an Infrastructure DevOps Engineer at AMD in Hyderabad, India, running compute clusters, FlexLM EDA licenses, Methodics ICM, and automation for semiconductor design teams globally.",
         "disambiguatingDescription": "CAD Infrastructure and DevOps engineer at AMD, Hyderabad. Oversees 100+ FlexLM EDA licenses, 20+ Methodics ICM servers, Perforce Helix Core, Linux RHEL clusters, and 60+ scheduled automation jobs for global chip design teams.",
@@ -461,6 +461,7 @@
 
     .hero-sentence { max-width: 44ch; color: var(--ink); }
     .hero-sentence strong { color: var(--ink); font-weight: 600; }
+    .hero-stack { font-size: var(--small); font-weight: 600; color: var(--accent); letter-spacing: 0.01em; }
 
     .hero h1 {
       font-size: var(--display);
@@ -661,13 +662,7 @@
     }
     .about-top p b { font-weight: 600; }
 
-    .about-bottom {
-      display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--gap);
-      align-items: start;
-    }
-    .portrait { grid-column: 1 / span 5; margin: 0; overflow: hidden; background: var(--bg); }
-    .portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center top; }
-    .about-right { grid-column: 7 / span 6; display: flex; flex-direction: column; gap: clamp(36px, 4vw, 56px); }
+    .about-right { display: flex; flex-direction: column; gap: clamp(36px, 4vw, 56px); }
     .about-facts-wrap {
       display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--gap);
     }
@@ -687,7 +682,6 @@
     .about-photo:hover img { transform: scale(1.03); }
     .about-photo.focus-sky img { object-position: center 28%; }
     .about-photo.focus-top img { object-position: center 15%; }
-    .about-photo.focus-mid img { object-position: center 42%; }
     .about-photo.focus-low img { object-position: center 78%; }
 
     .group-label { color: var(--soft); font-size: var(--small); font-weight: 600; margin-bottom: 8px; }
@@ -855,7 +849,7 @@
       transition: border-bottom-color .2s;
     }
     .contact-form textarea { min-height: 100px; resize: vertical; }
-    .contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--paper-soft); opacity: 0.75; }
+    .contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--paper-soft); opacity: 0.92; }
     .contact-form input:focus, .contact-form textarea:focus { border-bottom-width: 3px; }
     .contact-form .btn { align-self: flex-start; margin-top: 8px; }
     .form-status { min-height: 1.5em; color: var(--paper-soft); font-size: var(--small); margin-top: 4px; }
@@ -937,15 +931,15 @@
       .top { grid-template-columns: 1fr auto; row-gap: 4px; }
       .top nav { grid-column: 1 / -1; grid-row: 2; }
       .hero-bottom { grid-template-columns: 1fr; row-gap: 28px; }
-      .hero-bottom .hero-intro { order: 2; max-width: 44ch; }
-      .hero-bottom h1 { order: 1; }
+      .hero-bottom .hero-intro { order: 1; max-width: 44ch; }
+      .hero-bottom h1 { order: 2; }
       .hero { padding-top: 24px; }
 
-      .stats-grid, .sites-grid, .edu-grid, .about-top, .about-bottom, .contact-top, .foot-main, .project {
+      .stats-grid, .sites-grid, .edu-grid, .about-top, .contact-top, .foot-main, .project {
         grid-template-columns: minmax(0, 1fr);
       }
       .stats-grid .sec-head, .ledger, .sites-grid .sec-head, .sites-body, .edu-grid .sec-head, .edu-body,
-      .about-top .sec-head, .about-top p, .portrait, .about-right, .about-facts-wrap .about-right, .contact-aside, .contact-form,
+      .about-top .sec-head, .about-top p, .about-facts-wrap .about-right, .contact-aside, .contact-form,
       .foot-places, .foot-links, .project .text, .project .figure, .project.flip .text, .project.flip .figure {
         grid-column: 1 / -1; grid-row: auto;
       }
@@ -954,7 +948,6 @@
       .about-top .sec-head { margin-bottom: 20px; }
       .project .figure { margin-top: 28px; }
       .project.flip .figure { order: 2; }
-      .portrait { margin-bottom: 40px; max-width: 380px; }
       .contact-aside { margin-bottom: 28px; }
       .foot-links { margin-top: 36px; }
       .edu-grid .sec-head { position: static; }
@@ -969,7 +962,7 @@
       :root { --display: 11.4vw; }
       .stat { grid-template-columns: 1.9em 0.55em 1fr; }
       .site { min-height: 68px; }
-      .about-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .about-photos { grid-template-columns: 1fr; max-width: 380px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -998,6 +991,8 @@
         <a href="#about">About</a>
         <a href="#write-ups">Write Ups</a>
         <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/muhammad-ijaz-k" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="ext-icon" aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+        <a href="https://github.com/ijasgk" target="_blank" rel="noopener noreferrer">GitHub<svg class="ext-icon" aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
       </nav>
       <a class="btn" href="assets/Muhammad-Ijaz-K-Resume.pdf" download>
         <svg class="btn-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -1021,8 +1016,9 @@
         </div>
 
         <p class="hero-sentence">
-          I'm a CAD Infrastructure DevOps Engineer at AMD in Hyderabad. I keep the compute clusters, EDA licenses, and automation pipelines running for global silicon design teams.
+          I'm a CAD Infrastructure DevOps Engineer at AMD in Hyderabad. I own core infrastructure platforms, manage a 3-engineer team, and keep compute clusters, EDA licenses, and automation pipelines running for global silicon design teams.
         </p>
+        <p class="hero-stack">RHEL Linux · Python / FastAPI · Perforce &amp; Methodics ICM · FlexLM · IBM Spectrum LSF · Docker</p>
       </div>
 
       <h1 aria-label="I keep silicon design running · Muhammad Ijaz K (Ijaz)">
@@ -1061,7 +1057,7 @@
           </div>
           <div class="stat" data-reveal style="--i:4">
             <span class="num" data-roll>4</span><span class="plus">+</span>
-            <div class="cap"><b>Years in infrastructure DevOps at AMD</b><span>Since September 2022</span></div>
+            <div class="cap"><b>Years in infrastructure DevOps at AMD</b><span>Since Sept 2022 · System owner &amp; team lead (3)</span></div>
           </div>
         </div>
       </div>
@@ -1169,6 +1165,24 @@
             </div>
           </figure>
         </article>
+
+        <article class="project">
+          <div class="text" data-reveal>
+            <h3>System ownership and team leadership</h3>
+            <p>I serve as system owner for core EDA licensing, Methodics ICM, and automation platforms while managing and guiding a team of 3 engineers. I author implementation instructions, deployment SOPs, and architecture runbooks, review changes before production rollout, and keep delivery consistent across global design teams.</p>
+            <p class="stack"><span>System Ownership</span><span>Team Leadership (3)</span><span>Implementation SOPs</span><span>Runbooks &amp; Reviews</span></p>
+          </div>
+          <figure class="figure" data-reveal style="--i:2">
+            <div data-ui role="img" aria-label="Illustration of system ownership and team leadership responsibilities">
+              <div class="ui-bar"><span class="ui-title">System &amp; team governance</span><span>3 engineers</span></div>
+              <div class="ui-row"><span>Systems owned</span><span class="v">FlexLM · ICM · Automation</span></div>
+              <div class="ui-row sel"><span>Team leadership</span><span class="v">Managing &amp; guiding 3 engineers</span></div>
+              <div class="ui-row"><span>Implementation docs</span><span class="v">SOPs &amp; step-by-step guides</span></div>
+              <div class="ui-row"><span>Production readiness</span><span class="v">Runbooks &amp; peer reviews</span></div>
+              <div class="ui-note">Illustration of ownership scope, not live telemetry.</div>
+            </div>
+          </figure>
+        </article>
       </div>
     </section>
 
@@ -1233,7 +1247,7 @@
             <h2 id="about-h">About <span class="sr-only">Muhammad Ijaz (Ijaz at AMD)</span></h2>
           </div>
           <p data-reveal style="--i:1">
-            I am <b>Muhammad Ijaz K</b> (known to colleagues and the semiconductor engineering community simply as <b>Ijaz</b>, <b>Ijaz AMD</b>, or <b>Muhammad Ijaz AMD</b>) · a <b>CAD infrastructure, data and DevOps engineer</b> with an MCA from the College of Engineering, Trivandrum (CET), and more than four years at AMD supporting silicon design teams globally. In semiconductor engineering, CAD represents the high-performance computing clusters, EDA licensing, version control, and data systems that chip designers work on every day. I also integrate AI coding workflows daily · Claude Code and MCP servers · bounded by clear operational guardrails.
+            I am <b>Muhammad Ijaz K</b> (known to colleagues and the semiconductor engineering community simply as <b>Ijaz</b>, <b>Ijaz AMD</b>, or <b>Muhammad Ijaz AMD</b>) · a <b>CAD infrastructure, data and DevOps engineer</b> with an MCA from the College of Engineering, Trivandrum (CET), and more than four years at AMD supporting silicon design teams globally, owning core infrastructure systems and managing and guiding a team of 3 engineers with clear implementation instructions and runbooks. In semiconductor engineering, CAD represents the high-performance computing clusters, EDA licensing, version control, and data systems that chip designers work on every day. I also integrate AI coding workflows daily · Claude Code and MCP servers · bounded by clear operational guardrails.
           </p>
         </div>
 
@@ -1330,6 +1344,11 @@
           <div class="skill-row" data-reveal>
             <span class="cat">Access control, storage and security</span>
             <span class="items">LDAP binding, IAM / ACL permission models, NAS / NFS storage quotas, CVE assessment, secure secrets handling, RHEL patching and migration planning</span>
+          </div>
+          </div>
+          <div class="skill-row" data-reveal>
+            <span class="cat">Leadership and system ownership</span>
+            <span class="items">System ownership (EDA licensing, Methodics ICM, automation), managing and guiding a team of 3 engineers, implementation instructions, deployment SOPs, operational runbooks, peer reviews</span>
           </div>
         </div>
       </div>
@@ -1838,35 +1857,46 @@
     })();
   </script>
 
-  <!-- Motion (https://motion.dev) WAAPI-Accelerated Animation Enhancements -->
-  <script type="module">
-    import { animate, scroll, stagger } from "https://cdn.jsdelivr.net/npm/motion@11/+esm";
-
+  <!-- Native Zero-Dependency Scroll Progress & WAAPI Micro-Interactions -->
+  <script>
     (function () {
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var easeOut = 'cubic-bezier(0.16, 1, 0.3, 1)';
 
-      // 1. Scroll-linked reading progress indicator
+      // 1. Scroll-linked reading progress waterline
       var progressEl = document.getElementById('scrollProgress');
-      if (progressEl) {
-        try {
-          scroll(animate(progressEl, { scaleX: [0, 1] }, { ease: 'linear' }));
-        } catch (e) {}
+      if (progressEl && !reduced) {
+        var ticking = false;
+        var updateScroll = function () {
+          var doc = document.documentElement;
+          var max = doc.scrollHeight - window.innerHeight;
+          var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+          progressEl.style.transform = 'scaleX(' + ratio + ')';
+          ticking = false;
+        };
+        window.addEventListener('scroll', function () {
+          if (!ticking) {
+            window.requestAnimationFrame(updateScroll);
+            ticking = true;
+          }
+        }, { passive: true });
+        updateScroll();
       }
 
-      // 2. Multi-step choreographies for interactive EDA License auto-sweep
+      if (reduced || !Element.prototype.animate) return;
+
+      // 2. EDA License auto-sweep feedback
       var reclaimBtn = document.getElementById('reclaimBtn');
       var timingRow = document.getElementById('timingLicRow');
       var licFinding = document.getElementById('licFinding');
       if (reclaimBtn && timingRow && licFinding) {
         var sweepIcon = reclaimBtn.querySelector('.tag-icon');
         reclaimBtn.addEventListener('click', function () {
-          try {
-            if (sweepIcon) {
-              animate(sweepIcon, { transform: ['rotate(0deg)', 'rotate(360deg)'] }, { duration: 0.55, ease: [0.16, 1, 0.3, 1] });
-            }
-            animate(timingRow, { transform: ['scale(1)', 'scale(1.02)', 'scale(1)'] }, { duration: 0.35, ease: [0.16, 1, 0.3, 1] });
-            animate(licFinding, { opacity: [0.3, 1], transform: ['translateY(4px)', 'none'] }, { duration: 0.3, ease: [0.16, 1, 0.3, 1] });
-          } catch (e) {}
+          if (sweepIcon) {
+            sweepIcon.animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(360deg)' }], { duration: 550, easing: easeOut });
+          }
+          timingRow.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.02)' }, { transform: 'scale(1)' }], { duration: 350, easing: easeOut });
+          licFinding.animate([{ opacity: 0.3, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: easeOut });
         });
       }
 
@@ -1878,53 +1908,42 @@
           var tab = e.target.closest('.cron-pill');
           if (!tab) return;
           var type = tab.dataset.job;
-          var lines = document.querySelectorAll('#cronCode .cron-line');
-          var visibleLines = [];
-          lines.forEach(function (ln) {
+          var idx = 0;
+          document.querySelectorAll('#cronCode .cron-line').forEach(function (ln) {
             if (type === 'all' || ln.dataset.type === type) {
-              visibleLines.push(ln);
+              ln.animate(
+                [{ opacity: 0.25, transform: 'translateX(-4px)' }, { opacity: 1, transform: 'none' }],
+                { duration: 240, delay: idx * 40, easing: easeOut, fill: 'backwards' }
+              );
+              idx++;
             }
           });
-          try {
-            if (visibleLines.length > 0) {
-              animate(visibleLines, { opacity: [0.25, 1], transform: ['translateX(-4px)', 'none'] }, { delay: stagger(0.04), duration: 0.25, ease: [0.16, 1, 0.3, 1] });
-            }
-            animate(cronFinding, { opacity: [0.4, 1] }, { duration: 0.25 });
-          } catch (e) {}
+          cronFinding.animate([{ opacity: 0.4 }, { opacity: 1 }], { duration: 240 });
         });
       }
 
-      // 4. Subtle staggered pulse when toggling Global Clocks format
-      var tzToggle = document.getElementById('tzToggle');
-      if (tzToggle) {
-        tzToggle.addEventListener('click', function () {
-          var timeCells = document.querySelectorAll('.site-table .t');
-          try {
-            if (timeCells.length > 0) {
-              animate(timeCells, { opacity: [0.35, 1], transform: ['translateY(-3px)', 'none'] }, { delay: stagger(0.03), duration: 0.22, ease: [0.16, 1, 0.3, 1] });
-            }
-          } catch (e) {}
+      // 4. Staggered clock value transition on 12h/24h toggle
+      var timeToggle = document.getElementById('timeFormatToggle');
+      if (timeToggle) {
+        timeToggle.addEventListener('click', function () {
+          document.querySelectorAll('#siteList .t').forEach(function (cell, i) {
+            cell.animate(
+              [{ opacity: 0.35, transform: 'translateY(-3px)' }, { opacity: 1, transform: 'none' }],
+              { duration: 220, delay: i * 30, easing: easeOut, fill: 'backwards' }
+            );
+          });
         });
       }
 
-      // 5. Tactile copy feedback animation
-      var copyEmail = document.getElementById('copyEmail');
-      if (copyEmail) {
-        copyEmail.addEventListener('click', function () {
-          try {
-            animate(copyEmail, { transform: ['scale(1)', 'scale(0.96)', 'scale(1)'] }, { duration: 0.25, ease: [0.16, 1, 0.3, 1] });
-          } catch (e) {}
-        });
-      }
-
-      var copyCron = document.getElementById('copyCronBtn');
-      if (copyCron) {
-        copyCron.addEventListener('click', function () {
-          try {
-            animate(copyCron, { transform: ['scale(1)', 'scale(0.95)', 'scale(1)'] }, { duration: 0.25, ease: [0.16, 1, 0.3, 1] });
-          } catch (e) {}
-        });
-      }
+      // 5. Tactile copy press feedback
+      ['copyEmail', 'copyCronBtn'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('click', function () {
+            el.animate([{ transform: 'scale(1)' }, { transform: 'scale(0.96)' }, { transform: 'scale(1)' }], { duration: 220, easing: easeOut });
+          });
+        }
+      });
     })();
   </script>
 </body>
